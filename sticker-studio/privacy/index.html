@@ -300,26 +300,31 @@ footer {
 <section>
     <h2>6. Importación de videos mediante enlaces</h2>
     <p>
-        Cuando el usuario proporciona un enlace directo
-        a un video, la extensión puede realizar una
-        solicitud al servidor que aloja dicho contenido.
+        Cuando el usuario proporciona un enlace, la extensión
+        puede realizar solicitudes a la plataforma de origen,
+        como Instagram o TikTok, y a los servidores que alojan
+        el contenido multimedia.
     </p>
     <p>
-        Para determinados enlaces de plataformas sociales,
-        la extensión puede comunicarse con un importador
-        opcional ejecutado en el dispositivo del usuario,
-        mediante la dirección local 127.0.0.1.
+        Si la importación directa de TikTok falla, la extensión
+        puede utilizar TikWM (tikwm.com), un servicio externo
+        no oficial, previa autorización del usuario.
+        Se transmite la URL del video solicitado para obtener
+        el contenido multimedia.
     </p>
     <p>
-        El enlace seleccionado se transmite al importador
-        para solicitar el contenido correspondiente.
-        Los servicios externos pueden tratar información
-        técnica de conexión de acuerdo con sus propias
-        políticas de privacidad.
+        No se envían a TikWM conversaciones, contactos ni
+        credenciales de WhatsApp. Los servicios externos
+        pueden recibir información técnica de conexión,
+        como la dirección IP, y tratarla conforme a sus
+        propias prácticas. Team Jenny Duque no controla
+        sus plazos de conservación.
     </p>
     <p>
-        El importador es un componente independiente
-        de la extensión.
+        La edición y conversión del contenido se realizan
+        localmente en el navegador. El usuario puede rechazar
+        el uso de TikWM, en cuyo caso la importación
+        alternativa no se realizará.
     </p>
 </section>
 
@@ -348,9 +353,11 @@ footer {
         </li>
 
         <li>
-            <strong>127.0.0.1:</strong>
-            permite establecer una conexión opcional
-            con el importador local de videos.
+            <strong>Acceso opcional a sitios HTTPS:</strong>
+            permite solicitar los videos seleccionados
+            por el usuario, acceder a los servidores
+            multimedia y utilizar TikWM como alternativa
+            autorizada para TikTok.
         </li>
     </ul>
 </section>
@@ -413,7 +420,7 @@ footer {
     <p>
         JD Sticker Studio es una herramienta independiente
         y no está afiliada, patrocinada ni respaldada
-        oficialmente por WhatsApp o Meta.
+        oficialmente por WhatsApp, Meta, TikTok o TikWM.
     </p>
     <p>
         El uso de servicios externos está sujeto a sus
@@ -429,6 +436,11 @@ footer {
         <li>
             <a href="https://policies.google.com/privacy">
                 Política de privacidad de Google
+            </a>
+        </li>
+        <li>
+            <a href="https://www.tikwm.com/">
+                TikWM (servicio externo de importación)
             </a>
         </li>
     </ul>
