@@ -1,0 +1,543 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+<meta name="description" content="Crea stickers animados personalizados para WhatsApp Web con JD Sticker Studio, un proyecto de Team Jenny Duque.">
+<title>JD Sticker Studio | Team Jenny Duque</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: radial-gradient(ellipse at top, #153c70, #071426 60%);
+    color: #ffffff;
+    min-height: 100vh;
+    line-height: 1.7;
+}
+
+header {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #60a5fa, #2563eb);
+    display: grid;
+    place-items: center;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #b8c9df;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.hero {
+    text-align: center;
+    padding: 85px 24px 75px;
+}
+
+.app-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 28px;
+    background: linear-gradient(135deg, #60a5fa, #2563eb);
+    display: grid;
+    place-items: center;
+    margin: 0 auto 28px;
+    font-size: 46px;
+    font-weight: 800;
+    letter-spacing: -4px;
+    box-shadow: 0 10px 50px rgba(37,99,235,0.35);
+}
+
+.eyebrow {
+    color: #93c5fd;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: clamp(38px, 8vw, 76px);
+    line-height: 1.2;
+    letter-spacing: -2px;
+    margin: 20px 0;
+}
+
+h1 span {
+    color: #60a5fa;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 28px;
+    color: #b8c9df;
+    font-size: 18px;
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(59,130,246,0.12);
+    border: 1px solid rgba(96,165,250,0.25);
+    color: #93c5fd;
+    border-radius: 30px;
+    padding: 12px 22px;
+    font-size: 14px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #60a5fa;
+}
+
+.version {
+    font-size: 12px;
+    color: #8195b1;
+    margin-top: 15px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 24px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    text-align: center;
+    color: #b8c9df;
+    margin-bottom: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(147,197,253,0.18);
+    border-radius: 20px;
+    padding: 28px;
+    transition: transform 0.25s, border-color 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #60a5fa;
+}
+
+.feature-icon {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    background: rgba(59,130,246,0.15);
+    border-radius: 12px;
+    color: #93c5fd;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #b8c9df;
+    font-size: 14px;
+}
+
+.steps {
+    max-width: 750px;
+    margin: auto;
+}
+
+.step {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 24px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.number {
+    min-width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #2563eb;
+    font-weight: 700;
+}
+
+.step h3 {
+    margin-bottom: 6px;
+}
+
+.step p {
+    color: #b8c9df;
+    font-size: 15px;
+}
+
+.support {
+    text-align: center;
+    background: rgba(37,99,235,0.08);
+    border: 1px solid rgba(96,165,250,0.2);
+    border-radius: 24px;
+    padding: 45px 24px;
+    margin: 30px 0;
+}
+
+.support p {
+    color: #b8c9df;
+    margin: 15px 0 25px;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 22px;
+    margin: 5px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.button:hover {
+    background: #3b82f6;
+}
+
+.button-secondary {
+    background: transparent;
+    border: 1px solid #41638d;
+}
+
+footer {
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding: 35px 24px;
+    color: #8195b1;
+    font-size: 13px;
+}
+
+footer a {
+    color: #93c5fd;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.disclaimer {
+    max-width: 650px;
+    margin: 18px auto 0;
+    font-size: 11px;
+}
+
+@media (max-width: 800px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 55px 20px;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a class="brand" href="/">
+        <div class="logo">JD</div>
+        Team Jenny Duque
+    </a>
+
+    <nav>
+        <a href="#funciones">Funciones</a>
+        <a href="#instrucciones">Cómo usarlo</a>
+        <a href="#soporte">Soporte</a>
+        <a href="/sticker-studio/privacy/">Privacidad</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero">
+
+    <div class="app-icon">JD</div>
+
+    <div class="eyebrow">
+        Un proyecto de Team Jenny Duque
+    </div>
+
+    <h1>JD <span>Sticker Studio.</span></h1>
+
+    <p>
+        Convierte tus momentos favoritos en stickers
+        personalizados. Recorta, crea y comparte
+        directamente desde WhatsApp Web.
+    </p>
+
+    <div class="status">
+        <span class="dot"></span>
+        Próximamente en Chrome Web Store
+    </div>
+
+    <div class="version">
+        Versión 0.1.1
+    </div>
+
+</section>
+
+<section class="container" id="funciones">
+
+    <h2 class="section-title">
+        Tu creatividad, sin complicaciones.
+    </h2>
+
+    <p class="section-description">
+        Herramientas diseñadas para crear y compartir
+        tus propios stickers.
+    </p>
+
+    <div class="grid">
+
+        <article class="card">
+            <div class="feature-icon">▶</div>
+            <h3>Importa tus videos</h3>
+            <p>
+                Selecciona archivos multimedia desde
+                tu dispositivo para comenzar a crear.
+            </p>
+        </article>
+
+        <article class="card">
+            <div class="feature-icon">✂</div>
+            <h3>Recorte personalizado</h3>
+            <p>
+                Elige el fragmento que deseas convertir
+                en un sticker animado.
+            </p>
+        </article>
+
+        <article class="card">
+            <div class="feature-icon">✦</div>
+            <h3>Stickers animados</h3>
+            <p>
+                Transforma tus momentos favoritos
+                en stickers personalizados.
+            </p>
+        </article>
+
+        <article class="card">
+            <div class="feature-icon">♫</div>
+            <h3>Funciones de audio</h3>
+            <p>
+                Explora las opciones de audio disponibles
+                para acompañar tus creaciones.
+            </p>
+        </article>
+
+        <article class="card">
+            <div class="feature-icon">➤</div>
+            <h3>Envío directo</h3>
+            <p>
+                Comparte tus stickers en una conversación
+                activa de WhatsApp Web.
+            </p>
+        </article>
+
+        <article class="card">
+            <div class="feature-icon">◎</div>
+            <h3>Identidad JD</h3>
+            <p>
+                Una experiencia creativa desarrollada
+                bajo la identidad de Team Jenny Duque.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<section class="container" id="instrucciones">
+
+    <h2 class="section-title">¿Cómo funciona?</h2>
+
+    <p class="section-description">
+        Crea tus stickers en cuatro sencillos pasos.
+    </p>
+
+    <div class="steps">
+
+        <div class="step">
+            <div class="number">1</div>
+            <div>
+                <h3>Instala JD Sticker Studio</h3>
+                <p>
+                    Cuando esté disponible, instala
+                    la extensión desde Chrome Web Store.
+                </p>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="number">2</div>
+            <div>
+                <h3>Abre WhatsApp Web</h3>
+                <p>
+                    Inicia sesión y selecciona la
+                    conversación donde deseas enviar
+                    tu sticker.
+                </p>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="number">3</div>
+            <div>
+                <h3>Crea tu sticker</h3>
+                <p>
+                    Abre la extensión, selecciona tu video
+                    y personaliza el fragmento deseado.
+                </p>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="number">4</div>
+            <div>
+                <h3>Comparte tu creación</h3>
+                <p>
+                    Verifica la conversación seleccionada
+                    y utiliza la opción de envío.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container" id="soporte">
+
+    <div class="support">
+
+        <h2>Estamos para ayudarte.</h2>
+
+        <p>
+            ¿Tienes preguntas, sugerencias o problemas
+            con JD Sticker Studio? Contáctanos.
+        </p>
+
+        <a class="button"
+           href="mailto:teamjennyduque@gmail.com">
+            Contactar soporte
+        </a>
+
+        <a class="button button-secondary"
+           href="/sticker-studio/privacy/">
+            Política de privacidad
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>
+        &copy; 2026 Team Jenny Duque.
+        Todos los derechos reservados.
+    </p>
+
+    <p>
+        <a href="/">Inicio</a>
+        <a href="/sticker-studio/privacy/">Privacidad</a>
+        <a href="mailto:teamjennyduque@gmail.com">Contacto</a>
+    </p>
+
+    <p class="disclaimer">
+        JD Sticker Studio es una herramienta independiente.
+        No está afiliada, patrocinada ni respaldada
+        oficialmente por WhatsApp, Meta o Google.
+    </p>
+
+</footer>
+
+</body>
+</html>
